@@ -1,0 +1,34 @@
+.faq-section {
+  background: var(--color-active-green);
+  color: var(--color-white);
+}
+
+.faq-layout {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: var(--space-5);
+}
+
+.faq-intro .section-label {
+  opacity: 0.8;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  font-size: 13px;
+}
+
+.faq-intro h2 {
+  color: var(--color-white);
+  margin-top: var(--space-1);
+}
+
+.faq-accordion .accordion-trigger {
+  color: var(--color-text-dark);
+}
+
+@media (min-width: 900px) {
+  .faq-layout {
+    grid-template-columns: 1fr 1.4fr;
+    align-items: start;
+  }
+}

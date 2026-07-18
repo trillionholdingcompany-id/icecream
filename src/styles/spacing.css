@@ -1,0 +1,18 @@
+:root {
+  --space-1: 8px;
+  --space-2: 16px;
+  --space-3: 24px;
+  --space-4: 32px;
+  --space-5: 40px;
+  --space-6: 48px;
+  --space-8: 64px;
+  --space-10: 80px;
+  --space-12: 96px;
+
+  --section-padding-y: var(--space-10);
+  --section-padding-y-mobile: var(--space-6);
+
+  --radius-pill: 9999px;
+  --radius-card: 24px;
+  --radius-sm: 12px;
+}

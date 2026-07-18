@@ -1,0 +1,37 @@
+.card {
+  background: var(--color-white);
+  border-radius: var(--radius-card);
+  padding: var(--space-4);
+}
+
+.card-product {
+  text-align: center;
+  transition: transform 0.2s ease-out;
+}
+
+.card-product img {
+  width: 100%;
+  max-width: 220px;
+  margin-inline: auto;
+}
+
+.card-product .price {
+  font-weight: 700;
+  margin-block: var(--space-1) var(--space-2);
+}
+
+.card-testimonial {
+  box-shadow: 0 4px 24px rgba(0, 0, 0, 0.06);
+}
+
+.card-testimonial .quote-icon {
+  color: var(--color-active-pink);
+  margin-bottom: var(--space-2);
+}
+
+.card-testimonial .avatar {
+  width: 48px;
+  height: 48px;
+  border-radius: 50%;
+  object-fit: cover;
+}

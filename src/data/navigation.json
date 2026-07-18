@@ -1,0 +1,9 @@
+{
+  "brand": "website kamu",
+  "links": [
+    { "label": "BERANDA", "href": "#beranda" },
+    { "label": "MENU", "href": "#produk" },
+    { "label": "TENTANG", "href": "#tentang" },
+    { "label": "KONTAK", "href": "#kontak" }
+  ]
+}

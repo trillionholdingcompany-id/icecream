@@ -1,0 +1,30 @@
+{
+  "sectionLabel": "Menu Kami",
+  "sectionHeading": "Pilih Rasa Favoritmu",
+  "products": [
+    {
+      "id": "green",
+      "flavor": "Mint Choklad",
+      "price": 125000,
+      "image": "https://res.cloudinary.com/hhddj7rd/image/upload/v1784335958/file_00000000931081fab1b2f27f4063b1e4_wa3yz0.png"
+    },
+    {
+      "id": "yellow",
+      "flavor": "Vanilla Klasik",
+      "price": 110000,
+      "image": "https://res.cloudinary.com/hhddj7rd/image/upload/v1784335959/file_0000000054888207a29d4bee0be15efb_tgfdfj.png"
+    },
+    {
+      "id": "blue",
+      "flavor": "Swedish Vanilj",
+      "price": 120000,
+      "image": "https://res.cloudinary.com/hhddj7rd/image/upload/v1784335958/file_00000000e5e881faba62cbb9d40520cd_yalc0c.png"
+    },
+    {
+      "id": "red",
+      "flavor": "Strawbär Swirl",
+      "price": 130000,
+      "image": "https://res.cloudinary.com/hhddj7rd/image/upload/v1784335959/file_000000002a6481fab94825dd0ad9493a_bddqvn.png"
+    }
+  ]
+}

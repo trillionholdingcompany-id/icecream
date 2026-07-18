@@ -1,0 +1,37 @@
+.accordion-row {
+  background: rgba(255, 255, 255, 0.5);
+  border-radius: var(--radius-card);
+  margin-bottom: var(--space-2);
+  overflow: hidden;
+}
+
+.accordion-trigger {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: var(--space-3) var(--space-4);
+  background: transparent;
+  font-weight: 600;
+  text-align: left;
+}
+
+.accordion-trigger .chevron {
+  transition: transform 0.3s ease-in-out;
+  flex-shrink: 0;
+}
+
+.accordion-row.is-open .accordion-trigger .chevron {
+  transform: rotate(180deg);
+}
+
+.accordion-panel {
+  max-height: 0;
+  overflow: hidden;
+  transition: max-height 0.3s ease-in-out;
+}
+
+.accordion-panel-inner {
+  padding: 0 var(--space-4) var(--space-3);
+  opacity: 0.85;
+}

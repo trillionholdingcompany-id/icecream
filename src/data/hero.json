@@ -1,0 +1,40 @@
+{
+  "headline": "Nikmati Kebahagiaan di Setiap Gigitan",
+  "subtext": "Dibuat dari bahan-bahan pilihan tanpa kompromi, setiap cup es krim kami adalah momen kebahagiaan kecil yang layak kamu nikmati setiap hari.",
+  "ctaPrimary": { "label": "PESAN SEKARANG", "href": "#produk" },
+  "ctaSecondary": { "label": "LIHAT VIDEO PROMO", "href": "#video" },
+  "reviewCount": "10K+ Ulasan",
+  "reviewLabel": "Pelanggan kami puas",
+  "slides": [
+    {
+      "id": "green",
+      "flavor": "Mint Choklad",
+      "color": "#87C17A",
+      "image": "https://res.cloudinary.com/hhddj7rd/image/upload/v1784335958/file_00000000931081fab1b2f27f4063b1e4_wa3yz0.png"
+    },
+    {
+      "id": "yellow",
+      "flavor": "Vanilla Klasik",
+      "color": "#F1E5C4",
+      "image": "https://res.cloudinary.com/hhddj7rd/image/upload/v1784335959/file_0000000054888207a29d4bee0be15efb_tgfdfj.png"
+    },
+    {
+      "id": "purple",
+      "flavor": "Ube Delight",
+      "color": "#9B7EBD",
+      "image": "https://res.cloudinary.com/hhddj7rd/image/upload/v1784335959/file_0000000010c481fa8cc399487443fb3f_fk5z0r.png"
+    },
+    {
+      "id": "blue",
+      "flavor": "Swedish Vanilj",
+      "color": "#71C4D4",
+      "image": "https://res.cloudinary.com/hhddj7rd/image/upload/v1784335958/file_00000000e5e881faba62cbb9d40520cd_yalc0c.png"
+    },
+    {
+      "id": "red",
+      "flavor": "Strawbär Swirl",
+      "color": "#E37471",
+      "image": "https://res.cloudinary.com/hhddj7rd/image/upload/v1784335959/file_000000002a6481fab94825dd0ad9493a_bddqvn.png"
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "name": "icecream-website",
+  "version": "1.0.0",
+  "description": "Premium ice cream landing page template - website kamu",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "devDependencies": {
+    "vite": "^5.4.0"
+  },
+  "license": "MIT"
+}

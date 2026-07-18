@@ -1,0 +1,29 @@
+{
+  "brand": "website kamu",
+  "tagline": "Es krim premium untuk setiap momen bahagia.",
+  "columns": [
+    {
+      "title": "Alamat",
+      "items": ["Jl. Contoh No. 123", "Jakarta Selatan, Indonesia"]
+    },
+    {
+      "title": "Jam Buka",
+      "items": ["Setiap hari", "10.00 - 22.00 WIB"]
+    },
+    {
+      "title": "Tautan Cepat",
+      "links": [
+        { "label": "Beranda", "href": "#beranda" },
+        { "label": "Menu", "href": "#produk" },
+        { "label": "Tentang Kami", "href": "#tentang" },
+        { "label": "Kontak", "href": "#kontak" }
+      ]
+    }
+  ],
+  "social": [
+    { "label": "WhatsApp", "href": "https://wa.me/6280000000000", "icon": "whatsapp" },
+    { "label": "Instagram", "href": "https://instagram.com/websitekamu", "icon": "instagram" },
+    { "label": "Facebook", "href": "https://facebook.com/websitekamu", "icon": "facebook" }
+  ],
+  "copyright": "© 2026 website kamu. Semua hak cipta dilindungi."
+}

@@ -1,0 +1,48 @@
+.feature-grid-section {
+  background: var(--color-section-brown);
+  color: var(--color-white);
+}
+
+.feature-grid-section .section-label {
+  opacity: 0.7;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  font-size: 13px;
+}
+
+.feature-grid-section h2 {
+  color: var(--color-white);
+  margin-top: var(--space-1);
+  margin-bottom: var(--space-6);
+}
+
+.product-grid {
+  display: grid;
+  grid-template-columns: repeat(1, 1fr);
+  gap: var(--space-3);
+}
+
+.product-grid .card-product h3 {
+  font-family: var(--font-body);
+  font-weight: 700;
+  font-size: 16px;
+  color: var(--color-text-dark);
+  margin-top: var(--space-2);
+}
+
+.product-grid .card-product .price {
+  color: var(--color-text-dark);
+}
+
+@media (min-width: 640px) {
+  .product-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (min-width: 1024px) {
+  .product-grid {
+    grid-template-columns: repeat(4, 1fr);
+  }
+}

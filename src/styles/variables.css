@@ -1,0 +1,4 @@
+/* Central token file — imports all design tokens. Edit colors.css, spacing.css,
+   or typography.css directly to change the design system globally. */
+@import './colors.css';
+@import './spacing.css';

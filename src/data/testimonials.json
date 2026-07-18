@@ -1,0 +1,24 @@
+{
+  "sectionLabel": "Testimoni",
+  "sectionHeading": "Apa Kata Mereka",
+  "items": [
+    {
+      "quote": "Tekstur es krimnya lembut banget dan rasanya gak terlalu manis. Sekarang langganan tiap minggu!",
+      "name": "Dian Pratiwi",
+      "role": "Pelanggan Setia, Jakarta",
+      "avatar": ""
+    },
+    {
+      "quote": "Pengirimannya cepat dan es krimnya masih beku sempurna waktu sampai. Recommended!",
+      "name": "Reza Firmansyah",
+      "role": "Pelanggan, Bandung",
+      "avatar": ""
+    },
+    {
+      "quote": "Favorit keluarga di rumah. Anak-anak suka banget sama rasa Mint Choklad-nya.",
+      "name": "Sari Wulandari",
+      "role": "Pelanggan, Surabaya",
+      "avatar": ""
+    }
+  ]
+}

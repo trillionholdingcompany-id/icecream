@@ -1,0 +1,10 @@
+{
+  "name": "website kamu",
+  "short_name": "website kamu",
+  "description": "Es krim premium untuk setiap momen bahagia.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#F8F5F0",
+  "theme_color": "#71C4D4",
+  "icons": []
+}
